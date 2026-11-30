@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0514-freedom-trail](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0514-freedom-trail) |
 | [0629-k-inverse-pairs-array](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0629-k-inverse-pairs-array) |
 | [0678-valid-parenthesis-string](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0409-longest-palindrome) |
+| [0514-freedom-trail](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0514-freedom-trail) |
 | [0678-valid-parenthesis-string](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0748-shortest-completing-word](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0748-shortest-completing-word) |
 | [0856-score-of-parentheses](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0856-score-of-parentheses) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0514-freedom-trail](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0514-freedom-trail) |
 | [0938-range-sum-of-bst](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
@@ -466,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0322-coin-change) |
 | [0513-find-bottom-left-tree-value](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
+| [0514-freedom-trail](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0514-freedom-trail) |
 | [1096-brace-expansion-ii](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
