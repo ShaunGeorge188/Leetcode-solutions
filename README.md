@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0629-k-inverse-pairs-array](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0629-k-inverse-pairs-array) |
 | [0678-valid-parenthesis-string](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [0838-push-dominoes](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [0877-stone-game](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1140-stone-game-ii) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0514-freedom-trail](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0514-freedom-trail) |
 | [0678-valid-parenthesis-string](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0748-shortest-completing-word](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0748-shortest-completing-word) |
+| [0838-push-dominoes](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [0856-score-of-parentheses](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0940-distinct-subsequences-ii) |
@@ -523,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0321-create-maximum-number](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [0392-is-subsequence](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0838-push-dominoes](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [0948-bag-of-tokens](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0948-bag-of-tokens) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
