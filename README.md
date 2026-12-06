@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2241-design-an-atm-machine](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2241-design-an-atm-machine) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2540-minimum-common-value](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2540-minimum-common-value) |
+| [2585-number-of-ways-to-earn-points](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 | [2614-prime-in-diagonal](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2747-count-zero-request-servers](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2585-number-of-ways-to-earn-points](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Greedy
@@ -771,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [2585-number-of-ways-to-earn-points](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -838,4 +841,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/0239-sliding-window-maximum) |
+## Multiple Knapsack
+|  |
+| ------- |
+| [2585-number-of-ways-to-earn-points](https://github.com/ShaunGeorge188/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 <!---LeetCode Topics End-->
